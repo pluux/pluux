@@ -1,16 +1,22 @@
-## Hi there 👋
 
-<!--
-**pluux/pluux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+       .---------------------------------.
+       |#::::::::::::: . :::::::::::::::#|
+       |# .---------------------------. #|
+       |# |                           | #|                      pluux@thinkpad
+       |# |   C:\Users\pluux>_         | #|              ----------------------------
+       |# |                           | #|               studying:   computer engineering
+       |# |                           | #|               uni:        ulpgc
+       |# '---------------------------' #|               location:   canary islands
+       |# L14                 ThinkPad #|                machine:    thinkpad <3
+       '================================='               os:         windows / linux
+      /# [=][=][=][=][=][=][=][=][=][=] #\               editor:     vscode
+     /# [ ][ ][ ][ ][ ][ ][ ][ ][ ][ ]  #\               language:   python
+    /# [ ][ ][ ][ ][ @ ][ ][ ][ ][ ][ ]  #\              
+   /# [ ][ ][ ][ ][ ][ ][ ][ ][ ][ ][ ]   #\             
+  /#       [____________________]           #\
+ /#          [____][__][____]                #\
+/#           |              |                 #\
+'============|______________|=================='
+ \____________________________________________/
